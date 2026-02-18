@@ -1,0 +1,30 @@
+/*
+* Cristtell Jerenmy Paz Perdomo
+ * */
+package com.example.ejerciciosexpociciongrupo2
+
+fun main(){
+    val verificador = Rango()
+
+    println("\n--- Operador AND ---")
+    println("¿Esta en el rango (10-20)?: ${verificador.estaEnRango(15)}")
+
+    println("\n--- Operador Or ---")
+    println("¿Es menor que 10 o mayor que 20?: ${verificador.estaFueraRango(25)}")
+
+    println("\n--- Operador NOT")
+    println("¿No esta en el rango?: ${verificador.noEstaEnRango(15)}")
+}
+class Rango{
+    fun estaEnRango(numero: Int): Boolean{
+        return numero > 10 && numero < 20
+    }
+
+    fun estaFueraRango(numero: Int): Boolean{
+        return numero < 10 || numero > 20
+    }
+
+    fun noEstaEnRango(numero: Int): Boolean{
+        return !(numero > 10 && numero < 20)
+    }
+}
